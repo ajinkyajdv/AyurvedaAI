@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at right, #0a1a2a 0%, #000 45%);
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.dashboard-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 50px;
+}
+
+/* ================= HEADER ================= */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #4da6ff;
+}
+
+.dashboard-logo {
+  font-size: 36px;
+  font-weight: 700;
+  color: #4da6ff;
+}
+
+/* ================= MAIN AREA ================= */
+.dashboard-main {
+  display: flex;
+  flex: 1;
+  margin-top: 30px;
+  overflow: hidden;
+}
+
+/* ================= CHAT AREA ================= */
+.chat-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #0f1f33;
+  border-radius: 12px;
+  padding: 20px;
+  height: calc(100vh - 130px);
+  overflow-y: auto;
+}
+
+/* ================= PAGE TITLE ================= */
+.chat-area h2 {
+  color: #4da6ff;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* ================= MESSAGES / HISTORY ITEMS ================= */
+.messages {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Individual Q&A block */
+.message.bot {
+  background-color: #1a2a3a;
+  color: #f1f1f1;
+  padding: 16px;
+  border-radius: 12px;
+  position: relative;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* Question styling */
+/* Q: and A: labels styling */
+.message.bot strong {
+  color: #4da6ff;       /* Blue color for labels */
+  font-weight: 600;      /* Bold */
+  display: inline-block; /* Ensures proper spacing */
+  min-width: 25px;       /* Aligns Q: and A: vertically */
+}
+
+.message.bot .qa-row {
+  display: flex;
+  gap: 6px; /* space between label and text */
+  align-items: flex-start;
+}
+.message.bot .qa-label {
+  color: #4da6ff;
+  font-weight: 600;
+  flex-shrink: 0;
+  width: 25px;
+}
+
+
+/* Question and answer block separate lines */
+.message.bot p {
+  margin: 4px 0;
+}
+
+/* ================= NO DATA MESSAGE ================= */
+.chat-area p {
+  font-style: italic;
+  color: #aaa;
+  text-align: center;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .dashboard-container {
+    padding: 20px;
+  }
+
+  .dashboard-main {
+    flex-direction: column;
+  }
+
+  .chat-area {
+    height: auto;
+    max-height: calc(100vh - 180px);
+  }
+}

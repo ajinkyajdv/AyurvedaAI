@@ -1,0 +1,124 @@
+/* ================= PAGE WRAPPER ================= */
+.excel-container {
+  min-height: calc(100vh - 130px);
+  padding: 40px 60px;
+  background: radial-gradient(circle at right, #0a1a2a 0%, #000 45%);
+  color: #ffffff;
+  width: 100%;
+  overflow-x: auto; /* allow horizontal scroll if table too wide */
+  scroll-behavior: smooth; /* smooth scrolling */
+}
+
+/* ================= HEADER ================= */
+.excel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.excel-header h2 {
+  font-size: 45px;
+  color: #4da6ff;
+}
+
+/* ================= TABLE ================= */
+.excel-table {
+  width: 100%;
+  background-color: #0f1f33;
+  border-radius: 12px;
+  overflow: hidden;
+  border-collapse: collapse;
+  border: 1px solid #4da6ff;
+  transition: all 0.3s ease; /* smooth hover and style changes */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); /* subtle 3D depth */
+}
+
+/* Table header */
+.excel-table th {
+  padding: 14px;
+  text-align: left;
+  color: #4da6ff;
+  background-color: rgba(77, 166, 255, 0.08);
+  font-weight: 600;
+  position: sticky; /* sticky header */
+  top: 0;
+  backdrop-filter: blur(6px); /* frosted glass effect */
+  z-index: 2;
+}
+
+/* Table cells */
+.excel-table td {
+  padding: 14px;
+  border-top: 1px solid rgba(77, 166, 255, 0.25);
+  transition: background-color 0.25s ease, transform 0.2s ease; /* smooth hover */
+}
+
+/* Hover effect */
+.excel-table tr:hover td {
+  background-color: rgba(77, 166, 255, 0.08);
+  transform: translateX(2px); /* subtle horizontal move */
+}
+
+/* Empty state */
+.excel-table td[colspan] {
+  text-align: center;
+  color: #9dbfff;
+  padding: 30px;
+}
+
+/* Button in table */
+.excel-table button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  background: linear-gradient(135deg, #4da6ff, #1f7cff);
+  color: #fff;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.3s ease;
+  margin-bottom: 8px;
+}
+
+.excel-table button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(77, 166, 255, 0.35);
+}
+
+/* ================= SCROLLBAR STYLING ================= */
+.excel-container::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+.excel-container::-webkit-scrollbar-track {
+  background: rgba(15, 31, 51, 0.5);
+  border-radius: 10px;
+}
+
+.excel-container::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #4da6ff, #1f7cff);
+  border-radius: 10px;
+  border: 3px solid rgba(15, 31, 51, 0.5);
+}
+
+.excel-container::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #1f7cff, #4da6ff);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .excel-container {
+    padding: 20px;
+  }
+
+  .excel-table {
+    font-size: 12px;
+  }
+
+  .excel-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}

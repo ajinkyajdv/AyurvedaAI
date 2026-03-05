@@ -1,0 +1,116 @@
+/* ================= PAGE WRAPPER ================= */
+.kb-container {
+  min-height: calc(100vh - 130px);
+  padding: 40px 60px;
+  background: radial-gradient(circle at right, #0a1a2a 0%, #000 45%);
+  color: #ffffff;
+}
+
+/* ================= HEADINGS ================= */
+.kb-container h2 {
+  font-size: 32px;
+  color: #4da6ff;
+  margin-bottom: 25px;
+}
+
+.kb-container h3 {
+  font-size: 22px;
+  color: #4da6ff;
+  margin: 30px 0 15px;
+}
+
+/* ================= UPLOAD SECTION ================= */
+.kb-upload {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: #0f1f33;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #4da6ff;
+  width: fit-content;
+}
+
+/* File input */
+.kb-upload input[type="file"] {
+  color: #ffffff;
+}
+
+/* Upload button */
+.kb-upload button {
+  padding: 10px 22px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg, #4da6ff, #1f7cff);
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.kb-upload button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(77, 166, 255, 0.35);
+}
+
+/* ================= STATUS MESSAGE ================= */
+.kb-message {
+  margin-top: 15px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #4da6ff;
+}
+
+/* ================= TABLE ================= */
+.kb-table {
+  width: 100%;
+  max-width: 900px;
+  background-color: #0f1f33;
+  border-radius: 12px;
+  overflow: hidden;
+  border-collapse: collapse;
+  border: 1px solid #4da6ff;
+}
+
+/* Table header */
+.kb-table th {
+  padding: 14px;
+  text-align: left;
+  color: #4da6ff;
+  background-color: rgba(77, 166, 255, 0.08);
+  font-weight: 600;
+}
+
+/* Table cells */
+.kb-table td {
+  padding: 14px;
+  border-top: 1px solid rgba(77, 166, 255, 0.25);
+}
+
+/* Hover effect */
+.kb-table tr:hover {
+  background-color: rgba(77, 166, 255, 0.08);
+}
+
+/* Empty state */
+.kb-table td[colspan] {
+  text-align: center;
+  color: #9dbfff;
+  padding: 30px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .kb-container {
+    padding: 25px;
+  }
+
+  .kb-upload {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .kb-table {
+    font-size: 14px;
+  }
+}
